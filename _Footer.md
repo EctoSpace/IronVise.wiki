@@ -1,0 +1,1 @@
+IronVise, by EctoSpace. [Repository](https://github.com/EctoSpace/IronVise) | [Website](https://ectospace.com/IronVise/) | [Releases](https://github.com/EctoSpace/IronVise/releases) | [Report a vulnerability](Security-and-Reporting). The server is licensed under BUSL-1.1; the SDKs under Apache-2.0. Compliance mappings are aids, not legal advice or certification.
